@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>روضة الياسمين</title>
+<style>
+@font-face{font-family:Tajawal;font-weight:400;src:url(fonts/tajawal-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Tajawal;font-weight:500;src:url(fonts/tajawal-arabic-500-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Tajawal;font-weight:700;src:url(fonts/tajawal-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Tajawal;font-weight:800;src:url(fonts/tajawal-arabic-800-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Tajawal;font-weight:400;src:url(fonts/tajawal-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Tajawal;font-weight:500;src:url(fonts/tajawal-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Tajawal;font-weight:700;src:url(fonts/tajawal-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Tajawal;font-weight:800;src:url(fonts/tajawal-latin-800-normal.woff2) format('woff2')}
+:root{--g1:#173a2b;--g2:#24553f;--gold:#a97a2c;--ink:#1d2622;--muted:#66736c;--line:#e3e8e5;--mint:#e9f1ec;--mint2:#eef5f0;--ease:cubic-bezier(0.23,1,0.32,1)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:#f6f7f5;font-family:Tajawal,sans-serif;color:var(--ink)}
+::selection{background:#dcebe2}
+a{color:var(--g2);text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #a97a2c;outline-offset:2px}
+.bg{position:fixed;inset:0;background:url(jasmine.jpg) center/cover;opacity:.4;z-index:0;pointer-events:none}
+.home .bg{opacity:.75;animation:drift 14s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:scale(1.04)}50%{transform:scale(1.08) translateY(-6px)}}
+.app{position:relative;z-index:1;min-height:100dvh;display:flex;flex-direction:column;max-width:560px;margin:0 auto;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+header{position:relative;overflow:hidden;color:#fff;border-radius:0 0 26px 26px;padding:calc(30px + env(safe-area-inset-top)) 18px 24px;display:flex;align-items:center;gap:12px}
+header::before{content:"";position:absolute;inset:0;background:url(jasmine.jpg) center/cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(23,58,43,.94),rgba(36,85,63,.84))}
+header>*{position:relative;z-index:1}
+.shine{position:absolute;top:0;right:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);animation:shine 5s linear infinite;z-index:1}
+@keyframes shine{from{transform:translateX(160%)}to{transform:translateX(-260%)}}
+h1{margin:0;font-weight:800;line-height:1.2}
+header p{margin:2px 0 0;color:#dcebe2;font-size:14px;line-height:1.5}
+.back{flex-shrink:0;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;border:0;cursor:pointer}
+.logo{flex-shrink:0;width:64px;height:64px;border-radius:20px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center}
+main{padding:18px 18px 0;display:flex;flex-direction:column;gap:16px}
+.card{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;background:rgba(255,255,255,.93);border:1px solid var(--line);box-shadow:0 4px 14px rgba(23,58,43,.07);color:var(--ink);text-align:start;width:100%;cursor:pointer}
+.ic{flex-shrink:0;border-radius:16px;background:var(--mint);display:flex;align-items:center;justify-content:center}
+.ic svg{fill:none;stroke:var(--g2);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.t{font-size:18px;font-weight:700}.s{font-size:14px;color:var(--muted);line-height:1.5}
+.col{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.pop{animation:up .42s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.press{transition:transform .14s ease-out}.press:active{transform:scale(.97)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:26px;background:var(--gold);color:#fff;font-size:18px;font-weight:700;border:0;width:100%;cursor:pointer}
+.btn2{background:var(--mint);color:var(--g2)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tile{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.93);border:1px solid var(--line);box-shadow:0 3px 10px rgba(23,58,43,.06);font-size:15px;font-weight:700;line-height:1.3;text-align:start;cursor:pointer;color:var(--ink)}
+.stat{padding:12px 6px;border-radius:16px;background:rgba(255,255,255,.93);border:1px solid var(--line);text-align:center;display:flex;flex-direction:column;gap:2px}
+.stat b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}.stat span{font-size:13px;color:var(--muted)}
+h2{margin:0;font-size:18px;font-weight:800;color:var(--g1)}
+.row{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:rgba(255,255,255,.93);border:1px solid var(--line)}
+.badge{flex-shrink:0;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.search{display:flex;align-items:center;gap:10px;height:50px;padding:0 14px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.search input{border:0;outline:0;flex:1;font-size:16px;background:transparent;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700;background:#fff;color:var(--g2);border:1px solid var(--line);cursor:pointer;transition:background .2s,color .2s}
+.chip.on{background:var(--g2);color:#fff;border-color:var(--g2)}
+.pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pills span{padding:8px 4px;border-radius:12px;background:var(--mint2);text-align:center;font-size:13px}
+select{height:50px;padding:0 14px;border-radius:16px;border:1px solid var(--line);background:#fff;font-size:16px;width:100%}
+.mini{flex-shrink:0;min-width:46px;height:44px;padding:0 8px;border-radius:12px;background:var(--mint);color:var(--g2);font-size:13px;font-weight:800;border:0;cursor:pointer}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 18px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center}
+nav.tabs div{width:100%;max-width:524px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:8px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 20px rgba(23,58,43,.1)}
+nav.tabs a{text-align:center;padding:10px 0;border-radius:16px;color:var(--muted);font-size:13px;font-weight:500;transition:background .2s,color .2s}
+nav.tabs a.on{background:var(--g2);color:#fff;font-weight:700}
+.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;background:var(--g1);color:#fff;padding:12px 18px;border-radius:14px;font-size:15px;z-index:9;transition:opacity .2s,transform .25s var(--ease);pointer-events:none;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.stack{flex-direction:column;align-items:stretch;gap:12px;cursor:default}
+.dash{border:1.5px dashed var(--g2);background:rgba(255,255,255,.7);color:var(--g2)}
+@media (prefers-reduced-motion:reduce){.pop,.shine,.home .bg{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<div class="app" id="app"></div>
+<nav class="tabs" aria-label="التنقل"><div id="tabs"></div></nav>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const P={plus:'M12 5v14M5 12h14',check:'M4 12l5 5L20 6',cash:'M3 7h18v10H3zM3 11h18M7 15h3',chat:'M4 5h16v11H8l-4 4z',doc:'M6 3h9l4 4v14H6zM15 3v4h4',school:'M3 20h18M5 20V9l7-5 7 5v11M10 20v-5h4v5',ppl:'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M17 11a2.5 2.5 0 1 0 0-5M21 20c0-2.6-1.6-4.8-4-5.6',book:'M4 5h7a3 3 0 0 1 3 3v12a2.5 2.5 0 0 0-2.5-2.5H4zM20 5h-4a2 2 0 0 0-2 2M20 5v12.5h-5',panel:'M3 4h18v16H3zM3 9h18M8 14h3M8 17h6',report:'M6 3h9l4 4v14H6zM15 3v4h4M9 17v-3M12 17v-6M15 17v-4',out:'M12 19V5M6 11l6-6 6 6',inn:'M12 5v14M6 13l6 6 6-6',box:'M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10',key:'M14 10a4 4 0 1 0-4 4l2 2h2v2h2v2h3v-3l-5-5z',shop:'M4 9h16l-1 11H5zM8 9V7a4 4 0 0 1 8 0v2',lock:'M6 11h12v9H6zM9 11V8a3 3 0 0 1 6 0v3',branch:'M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 6-12 3-12 9',chart:'M4 20V10M10 20V4M16 20v-7M22 20H2',cog:'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 12h2M3 12h2M12 3v2M12 19v2',srch:'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4',clock:'M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 8v4l3 2'};
+const ic=(p,s=26,box=52)=>`<span class="ic" style="width:${box}px;height:${box}px"><svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[p]}"/></svg></span>`;
+const flower=`<svg width="44" height="44" viewBox="0 0 72 72" role="img" aria-label="زهرة الياسمين"><g fill="#fff" stroke="#e7c27a" stroke-width="1.4">${[0,72,144,216,288].map(r=>`<ellipse cx="36" cy="16" rx="9" ry="15" transform="rotate(${r} 36 36)"/>`).join('')}</g><circle cx="36" cy="36" r="7" fill="#e7c27a"/></svg>`;
+const d=(i)=>`style="animation-delay:${(i*0.05).toFixed(2)}s"`;
+function head(title,sub){return `<header><span class="shine" aria-hidden="true"></span><button class="back press" onclick="goBack()" aria-label="رجوع"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button><div><h1 style="font-size:23px">${title}</h1><p>${sub}</p></div></header>`}
+function soon(n){toast(`«${n}» تُبنى حين تصلنا تفاصيل هذه الصفحة`)}
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200)}
+const tile=(l,p,i)=>`<button class="tile press pop" ${d(i)} onclick="soon('${l}')">${ic(p,19,34)}<span>${l}</span></button>`;
+const V={
+home(){return `<header style="padding-top:calc(40px + env(safe-area-inset-top));padding-bottom:34px;border-radius:0 0 28px 28px"><span class="shine" aria-hidden="true"></span><span class="logo">${flower}</span><div><h1 style="font-size:30px">روضة الياسمين</h1><p style="font-size:15px">كل خدمات الروضة في مكان واحد</p></div></header>
+<main>${[['families','أولياء الأمور والطلبة','التسجيل، الحضور، الرسوم، والتواصل','ppl'],['courses','الدورات والبرامج','الدورات المتاحة ومواعيدها والاشتراك','book'],['admin','الإدارة والتحكم الكامل','المبيعات، المشتريات، المخزون، والصلاحيات','panel'],['reports','التقارير الرسمية','تقارير الجهات، الجرد، وفواتير «فاتورة»','report']].map((g,i)=>`<a class="card press pop" ${d(i)} href="#${g[0]}">${ic(g[3])}<span class="col"><span class="t">${g[1]}</span><span class="s">${g[2]}</span></span></a>`).join('')}
+<button class="btn press" onclick="toast('تسجيل الدخول يُفعَّل مع ربط قاعدة البيانات')">تسجيل الدخول</button></main>`},
+families(){const S={p:['حاضر','#dcebe2','#1f4a36'],a:['غائب','#f8e1dc','#8f2f20'],d:['رسوم متأخرة','#f6ead2','#6e4e12']};
+return head('أولياء الأمور والطلبة','التسجيل والحضور والرسوم والتواصل')+`<main>
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#66736c" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="${P.srch}"/></svg><input type="search" placeholder="ابحث بالاسم أو رقم الجوال" aria-label="بحث"></label>
+<div class="grid3"><div class="stat"><b style="color:#24553f">[٠]</b><span>حاضر اليوم</span></div><div class="stat"><b style="color:#b3412f">[٠]</b><span>غائب</span></div><div class="stat"><b style="color:#8a6418">[٠]</b><span>رسوم متأخرة</span></div></div>
+<div class="grid2">${[['تسجيل طالب جديد','plus'],['الحضور اليومي','check'],['الرسوم والأقساط','cash'],['مراسلة ولي الأمر','chat'],['ملفات الطلبة','doc'],['الفصول والمعلمات','school']].map((a,i)=>tile(a[0],a[1],i)).join('')}</div>
+<div style="display:flex;justify-content:space-between;align-items:center"><h2>طلبة اليوم</h2><a href="#families" onclick="soon('عرض الكل')">عرض الكل</a></div>
+${['p','a','p','d'].map((k,i)=>`<div class="row pop" ${d(i)}><span style="flex-shrink:0;width:42px;height:42px;border-radius:50%;background:#dcebe2;color:#24553f;font-weight:800;display:flex;align-items:center;justify-content:center">؟</span><span class="col"><span style="font-size:16px;font-weight:700">[اسم الطالب]</span><span class="s" style="font-size:13px">[الفصل] · ولي الأمر: [الاسم]</span></span><span class="badge" style="background:${S[k][1]};color:${S[k][2]}">${S[k][0]}</span></div>`).join('')}</main>`},
+courses(){const f=V._f||'all';return head('الدورات والبرامج','عرض الدورات ومواعيدها والاشتراك فيها')+`<main>
+<div class="chips" role="group" aria-label="تصفية">${[['all','الكل'],['open','متاحة للتسجيل'],['run','قائمة الآن'],['done','منتهية']].map(c=>`<button class="chip ${c[0]===f?'on':''}" onclick="V._f='${c[0]}';render()">${c[1]}</button>`).join('')}</div>
+${[0,1,2].map(i=>`<article class="card stack pop" ${d(i)}><div style="display:flex;gap:12px;align-items:flex-start">${ic('book',26,50)}<span class="col"><span class="t" style="font-weight:800">[اسم الدورة]</span><span class="s">[التصنيف] · [الفئة العمرية]</span></span><b style="color:#24553f;font-size:17px">[السعر] ر.س</b></div><div class="pills"><span>[الأيام]</span><span>[الوقت]</span><span>[المقاعد]</span></div><div style="display:flex;gap:8px"><button class="btn press" style="min-height:46px;font-size:16px" onclick="soon('اشتراك طالب')">اشتراك طالب</button><button class="btn btn2 press" style="min-height:46px;font-size:16px" onclick="soon('تفاصيل الدورة')">التفاصيل</button></div></article>`).join('')}
+<button class="btn dash press" style="border-radius:18px" onclick="soon('إضافة دورة')">+ إضافة دورة جديدة</button></main>`},
+admin(){const G=[['المبيعات',[['إدارة الفواتير','doc'],['المبيعات','shop'],['الطلبات','box'],['عرض أسعار','doc'],['قبض العملاء','inn'],['سند صرف عميل','out']]],['نقاط البيع',[['ملخص المبيعات','chart'],['إغلاق نقاط البيع','lock'],['إعداد الفروع','branch']]],['المشتريات والمصروفات',[['المشتريات','shop'],['المصروفات','cash'],['سند صرف مورد','out']]],['التأسيس والإعدادات',[['العملاء','ppl'],['الأصناف والمخزون','box'],['الخدمات','doc'],['الموردون','ppl'],['المستخدمون والصلاحيات','key'],['بيانات المنشأة','cog']]]];let n=0;
+return head('الإدارة والتحكم الكامل','الحسابات والمخزون والمستخدمون')+`<main style="gap:20px">${G.map(g=>`<section style="display:flex;flex-direction:column;gap:10px"><h2>${g[0]}</h2><div class="grid2">${g[1].map(x=>tile(x[0],x[1],n++)).join('')}</div></section>`).join('')}</main>`},
+reports(){return head('التقارير الرسمية','ما تطلبه الجهات الحكومية والخاصة')+`<main>
+<section class="card stack pop"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2 style="color:var(--ink)">الفوترة الإلكترونية «فاتورة»</h2><span class="badge" style="background:#dcebe2;color:#1f4a36">هيئة الزكاة</span></div>
+<div class="row" style="background:#eef5f0;border:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f6b45" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="${P.check}"/></svg><span style="flex:1;font-weight:700">المرحلة الأولى: إصدار الفاتورة برمز QR</span><span style="font-size:13px;font-weight:700;color:#1f4a36">جاهزة</span></div>
+<div class="row" style="background:#f6ead2;border:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6e4e12" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="${P.clock}"/></svg><span style="flex:1;font-weight:700">المرحلة الثانية: الربط مع المنصة</span><span style="font-size:13px;font-weight:700;color:#6e4e12">بانتظار البيانات</span></div>
+<button class="btn press" style="min-height:48px;font-size:16px" onclick="soon('تصدير الفواتير')">تصدير فواتير الفترة</button></section>
+<label style="font-weight:700" for="per">الفترة</label><select id="per"><option>هذا الشهر</option><option>الربع الحالي</option><option>هذه السنة</option><option>فترة مخصصة</option></select>
+<h2>التقارير</h2>${[['إقرار ضريبة القيمة المضافة','هيئة الزكاة والضريبة والجمارك'],['كشف الفواتير الصادرة','هيئة الزكاة والضريبة والجمارك'],['جرد المخزون والأصناف','المراجعة الداخلية'],['الطلبة المسجلون','[الجهة المشرفة على الروضة]'],['الحضور والغياب','[الجهة المشرفة على الروضة]'],['الإيرادات والمصروفات','المحاسب القانوني']].map((r,i)=>`<div class="row pop" ${d(i)}>${ic('report',21,40)}<span class="col"><span style="font-size:16px;font-weight:700">${r[0]}</span><span class="s" style="font-size:13px">${r[1]}</span></span><button class="mini press" onclick="soon('تصدير PDF')">PDF</button><button class="mini press" onclick="soon('تصدير Excel')">Excel</button></div>`).join('')}</main>`}
+};
+const TABS=[['home','الرئيسية'],['families','الطلبة'],['courses','الدورات'],['admin','الإدارة'],['reports','التقارير']];
+function route(){const r=location.hash.slice(1);return V[r]&&r!=='_f'?r:'home'}
+function render(){const r=route();document.body.className=r==='home'?'home':'';document.getElementById('app').innerHTML=V[r]();document.getElementById('tabs').innerHTML=TABS.map(t=>`<a href="#${t[0]}" class="${t[0]===r?'on':''}">${t[1]}</a>`).join('')}
+function goBack(){if(history.length>1)history.back();else location.hash='#home'}
+window.androidBack=function(){if(route()==='home')return false;history.back();return true};
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});render();
+</script>
+</body>
+</html>
