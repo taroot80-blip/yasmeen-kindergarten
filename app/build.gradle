@@ -12,3 +12,8 @@ android {
     buildTypes { release { minifyEnabled true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt') } }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
+
+dependencies {
+    // تحديثات Google Play من داخل التطبيق (مرن وإجباري)
+    implementation 'com.google.android.play:app-update:2.1.0'
+}
